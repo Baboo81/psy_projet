@@ -19,6 +19,28 @@
         <h1>{{ $homeData['banner']['title'] }}</h1>
         <p>{{ $homeData['banner']['subtitle'] }}</p>
     </div>
-</section
+</section>
 {{-- Section : Banner END--}}
+
+{{-- Section : Main --}}
+<section class="main-content">
+
+    <h2 class="section-title text-muted">
+        {{ $homeData['main']['title'] }}
+    </h2>
+
+    <div class="main-text text-muted my-5">
+        @foreach ($homeData['main']['paragraphs'] as $paragraph)
+            <p class="p-1">{{ $paragraph }}</p>
+        @endforeach
+    </div>
+
+    <div class="main-action">
+        <x-button href="#contact">
+            {{ $homeData['main']['button'] }}
+        </x-button>
+    </div>
+</section>
+
+{{-- Section : Main END--}}
 @endsection

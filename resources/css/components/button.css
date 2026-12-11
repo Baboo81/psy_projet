@@ -1,0 +1,48 @@
+.custom-btn
+{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 15px 25px;
+    border: none;
+    border-radius: 50px;
+
+    font-family: 'Lora', serif;
+    font-size: 1.1rem;
+    font-weight: 400;
+
+    text-decoration: none;
+    cursor: pointer;
+
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+/* Variante principale */
+.custom-btn-primary
+{
+    background-color: var(--vert);
+    color: var(--blanc);
+}
+
+/* Variante secondaire */
+.custom-btn-secondary
+{
+    background-color: var(--orange);
+    color: var(--blanc);
+}
+
+/* Survol */
+.custom-btn:hover
+{
+    background-color: var(--noir);
+    color: var(--blanc);
+}
+
+/* Navigation au clavier */
+.custom-btn:focus-visible
+{
+    outline: 2px solid var(--noir);
+    outline-offset: 4px;
+}
