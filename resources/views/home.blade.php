@@ -13,5 +13,9 @@
 
 @section('content')
 
+{{-- Section : Banner --}}
+<section class="home">
 
+</section
+{{-- Section : Banner END--}}
 @endsection

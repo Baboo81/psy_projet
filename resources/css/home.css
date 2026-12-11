@@ -15,3 +15,14 @@ html, body
     font-family: 'Roboto', sans-serif;
     min-height: 100%;
 }
+
+.home
+{
+    min-height: 100vh;
+    background-image: url('../../public/assets/img/home/hero.jpg');
+    display: flex;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}

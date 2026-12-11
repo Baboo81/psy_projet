@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Lora:ital,wght@0,400..700;1,400..700&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root
+{
+    --noir : #282828;
+    --orange : #F08109;
+    --vert : #5EB032;
+    --blanc : #FFFFFF;
+}
+
+nav
+{
+    height: 100px;
+    padding: 10px 20px;
+    background-color: var(--vert);
+}
+
+li > .nav-link
+{
+    color: var(--blanc);
+    font-size: 1.2rem;
+}
