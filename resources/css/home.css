@@ -19,10 +19,53 @@ html, body
 .home
 {
     min-height: 100vh;
-    background-image: url('../../public/assets/img/home/hero.jpg');
+    background-image: url('../../public/assets/img/home/hero.webp');
     display: flex;
     position: relative;
+    align-items: flex-end;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+}
+
+.home-title
+{
+    width: 100%;
+    min-height: 180px;
+    padding: 30px 20px;
+    background-color: var(--orange);
+    color: var(--blanc);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    font-family: 'Bodoni Moda', serif;
+    text-transform: uppercase;
+    gap: 15px;
+}
+
+.home-title h1,
+.home-title p
+{
+    font-size: 1.8rem;
+    font-weight: 400;
+    margin: 0;
+}
+
+@media screen and (max-width: 768px)
+{
+    .home-title
+    {
+        min-height: 140px;
+        gap: 10px;
+    }
+
+    .home-title h1,
+    .home-title p
+    {
+        font-size: 1.3rem;
+    }
 }

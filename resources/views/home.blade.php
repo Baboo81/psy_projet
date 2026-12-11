@@ -2,8 +2,8 @@
 
 @push('styles')
     @vite([
-        'ressources/css/reset.css',
-        'ressources/css/home',
+        'resources/css/reset.css',
+        'resources/css/home.css',
     ])
 @endpush
 
@@ -15,7 +15,10 @@
 
 {{-- Section : Banner --}}
 <section class="home">
-
+    <div class="home-title">
+        <h1>Rodriguez Perez Isabelle</h1>
+        <p>Psychologue</p>
+    </div>
 </section
 {{-- Section : Banner END--}}
 @endsection
