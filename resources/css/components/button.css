@@ -36,7 +36,7 @@
 /* Survol */
 .custom-btn:hover
 {
-    background-color: var(--noir);
+    background-color: var(--orange);
     color: var(--blanc);
 }
 
