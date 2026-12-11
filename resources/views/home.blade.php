@@ -16,8 +16,8 @@
 {{-- Section : Banner --}}
 <section class="home">
     <div class="home-title">
-        <h1>Rodriguez Perez Isabelle</h1>
-        <p>Psychologue</p>
+        <h1>{{ $homeData['banner']['title'] }}</h1>
+        <p>{{ $homeData['banner']['subtitle'] }}</p>
     </div>
 </section
 {{-- Section : Banner END--}}
