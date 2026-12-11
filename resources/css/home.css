@@ -85,6 +85,10 @@ html, body
     flex-direction: column;
 }
 
+.part-1
+{
+    padding: 200px 0px;
+}
 .section-title
 {
     font-size: clamp(1.8rem, 3vw, 2.5rem);

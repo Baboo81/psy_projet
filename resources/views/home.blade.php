@@ -24,21 +24,27 @@
 
 {{-- Section : Main --}}
 <section class="main-content">
+    <div class="part-1">
+        <h2 class="section-title text-muted">
+            {{ $homeData['main']['title'] }}
+        </h2>
 
-    <h2 class="section-title text-muted">
-        {{ $homeData['main']['title'] }}
-    </h2>
+        <div class="main-text text-muted my-5">
+            @foreach ($homeData['main']['paragraphs'] as $paragraph)
+                <p class="p-1">{{ $paragraph }}</p>
+            @endforeach
+        </div>
 
-    <div class="main-text text-muted my-5">
-        @foreach ($homeData['main']['paragraphs'] as $paragraph)
-            <p class="p-1">{{ $paragraph }}</p>
-        @endforeach
+        <div class="main-action">
+            <x-button href="#contact">
+                {{ $homeData['main']['button'] }}
+            </x-button>
+        </div>
     </div>
-
-    <div class="main-action">
-        <x-button href="#contact">
-            {{ $homeData['main']['button'] }}
-        </x-button>
+    <div class="part-2">
+        <div>
+            <img src="{{ asset('assets/img/home/isa.webp') }}" alt="Photo d'Isabel Rodriguez Perez" class="img-fluid rounded-5">
+        </div>
     </div>
 </section>
 
