@@ -20,7 +20,7 @@
                         <a class="nav-link" href="{{ route('infos') }}">Infos</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#">Prendre rendez-vous</a>
+                        <a class="nav-link" href="{{ route('contact') }}">Prendre rendez-vous</a>
                     </li>
                 </ul>
             </div>
