@@ -29,14 +29,14 @@
 /* Variante secondaire */
 .custom-btn-secondary
 {
-    background-color: var(--orange);
+    background-color: var(--noir);
     color: var(--blanc);
 }
 
 /* Survol */
 .custom-btn:hover
 {
-    background-color: var(--orange);
+    background-color: var(--noir);
     color: var(--blanc);
 }
 

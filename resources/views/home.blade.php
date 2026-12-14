@@ -43,14 +43,14 @@
                     </div>
                 </div>
             </div>
-            <div class="row part-2 align-items-center g-5">
-                <div class="col-12 col-md-6">
+            <div class="row part-2 align-items-center g-5 my-5">
+                <div class="col-12 col-md-4 text-center">
                     <img src="{{ asset('assets/img/home/isa.webp') }}" alt="Photo d'Isabel Rodriguez Perez"
-                        class="img-fluid rounded-5">
+                        class="img-fluid rounded-5 profile-photo">
                 </div>
-                <div class="col-12 col-md-6 text-muted main-text">
+                <div class="col-12 col-md-8 text-muted main-text">
                     @foreach ($homeData['part-2']['paragraphs'] as $paragraph)
-                        <p class="p-3">{{ $paragraph }}</p>
+                        <p class="p-1">{{ $paragraph }}</p>
                     @endforeach
                 </div>
             </div>
@@ -58,17 +58,15 @@
                 <div class="part-3 col-12">
                     <div class="main-text text-muted my-5">
                         @foreach ($homeData['part-3']['paragraphs'] as $paragraphTemp)
-                            <p class="p-3">{{ $paragraphTemp }}</p>
+                            <p class="">{{ $paragraphTemp }}</p>
                         @endforeach
                     </div>
-                </div>
-                <div class="main-text text-muted">
-                    <ul class="essential-questions list-unstyled">
+                     <ul class="essential-questions list-unstyled main-text text-muted">
                         @foreach ($homeData['part-3']['questions'] as $question)
-                            <li class="p-3">{{ $question }}</li>
+                            <li class="">{{ $question }}</li>
                         @endforeach
                     </ul>
-                    <p classs="p-3">
+                    <p class="main-text text-muted">
                         {{ $homeData['part-3']['conclusion'] }}
                     </p>
                 </div>

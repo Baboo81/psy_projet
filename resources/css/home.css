@@ -80,7 +80,7 @@ html, body
 .main-content
 {
     min-height: 80vh;
-    padding: 80px 4%;
+    padding: 100px 200px;
     display: flex;
     flex-direction: column;
 }
@@ -129,6 +129,33 @@ html, body
     margin-top: 120px;
 }
 /* Section : Main END */
+
+/* Section : Part-2 */
+.profile-photo
+{
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+}
+
+/* Tablette */
+@media (max-width: 991.98px)
+{
+    .profile-photo
+    {
+        max-width: 300px;
+    }
+}
+
+/* Smartphone */
+@media (max-width: 767.98px)
+{
+    .profile-photo
+    {
+        max-width: 250px;
+    }
+}
+/* Section : Part-2 END*/
 
 /* Section : Part-3 */
 .essential-questions
