@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Lora:ital,wght@0,400..700;1,400..700&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root
+{
+    --noir : #282828;
+    --orange : #F08109;
+    --vert : #5EB032;
+    --blanc : #FFFFFF;
+}
+
+html, body
+{
+    width: 100%;
+    overflow-x: hidden;
+    font-family: 'Roboto', sans-serif;
+    min-height: 100%;
+}
+
+/* =========================================
+   BANNER
+========================================= */
+
+.infos-banner {
+    width: 100%;
+    height: clamp(220px, 35vw, 450px);
+    overflow: hidden;
+}
+
+.infos-banner-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* =========================================
+   TYPOGRAPHIE
+========================================= */
+
+.main-text {
+    line-height: 1.7;
+}
+
+.main-text p {
+    margin: 0 0 1rem;
+}
+
+.main-text p:last-child {
+    margin-bottom: 0;
+}
+
+.infos-subtitle {
+    font-size: clamp(1.25rem, 2vw, 1.75rem);
+    font-weight: 400;
+}
+
+
+/* =========================================
+   TITRES DES SECTIONS
+========================================= */
+
+.section-title {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.section-title::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 65%;
+    height: 2px;
+    background-color: #529e35;
+}
+
+
+/* =========================================
+   LISTES
+========================================= */
+
+.infos-list {
+    padding-left: 1.5rem;
+    margin: 1.5rem 0 0;
+}
+
+.infos-list li {
+    padding: 0.4rem 0;
+}
+
+.infos-list li::marker {
+    color: #529e35;
+}
+
+
+/* =========================================
+   CONDITIONS D'ANNULATION
+========================================= */
+
+.cancellation-content {
+    background-color: #f5f7f3;
+    border-left: 3px solid #529e35;
+    border-radius: 0 12px 12px 0;
+    padding: 2rem;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 767.98px) {
+
+    .main-text {
+        line-height: 1.6;
+    }
+
+    .cancellation-content {
+        padding: 1.25rem;
+    }
+
+}

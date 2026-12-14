@@ -17,7 +17,7 @@
                         <a class="nav-link" href="{{ route('approche_therapeutique') }}">Approche thérapeutique</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#">Infos</a>
+                        <a class="nav-link" href="{{ route('infos') }}">Infos</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="#">Prendre rendez-vous</a>
