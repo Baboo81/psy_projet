@@ -10,7 +10,7 @@ class HomeController extends Controller
     public function index(): View
     {
         /**
-         * On récupère les datas depuiss le fichier : App/Data/home.php
+         * On récupère les datas depuis le fichier : App/Data/home.php
          */
         $homeData = require app_path('Data/home.php');
 
