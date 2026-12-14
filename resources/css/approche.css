@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Lora:ital,wght@0,400..700;1,400..700&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root
+{
+    --noir : #282828;
+    --orange : #F08109;
+    --vert : #5EB032;
+    --blanc : #FFFFFF;
+}
+
+html, body
+{
+    width: 100%;
+    overflow-x: hidden;
+    font-family: 'Roboto', sans-serif;
+    min-height: 100%;
+}
+
+/* =========================================
+   TYPOGRAPHIE
+========================================= */
+
+.main-text {
+    line-height: 1.7;
+}
+
+.main-text p {
+    margin: 0 0 1rem;
+}
+
+.main-text p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   TITRES DES SECTIONS
+========================================= */
+
+.section-title {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.section-title::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 65%;
+    height: 2px;
+    background-color: #529e35;
+}
+
+
+/* =========================================
+   APPROCHE THERAPEUTIQUE
+========================================= */
+
+.therapy-photo {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+}
+
+
+/* =========================================
+   PUBLIC CIBLE
+========================================= */
+
+.audience-list {
+    padding-left: 1.5rem;
+    margin-top: 1.5rem;
+    margin-bottom: 0;
+}
+
+.audience-list li {
+    padding: 0.4rem 0;
+}
+
+.audience-list li::marker {
+    color: #529e35;
+}
+
+
+/* =========================================
+   FORMATIONS PERSONNELLES
+========================================= */
+
+.qualifications-list {
+    padding-left: 1.5rem;
+    margin-bottom: 0;
+}
+
+.qualifications-list li {
+    padding: 0.4rem 0;
+}
+
+.qualifications-list li::marker {
+    color: #529e35;
+}
+
+.rights-title {
+    font-size: 1.4rem;
+    font-weight: 400;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 767.98px) {
+
+    .therapy-photo {
+        max-width: 350px;
+    }
+
+    .main-text {
+        line-height: 1.6;
+    }
+
+}
