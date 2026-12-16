@@ -1,16 +1,25 @@
-@import './components/button.css';
+/* =========================================
+   FRAMEWORK
+========================================= */
+
 @import 'bootstrap/dist/css/bootstrap.min.css';
 
+/* =========================================
+   STYLES GLOBAUX
+========================================= */
 
 @import './reset.css';
-@import './home.css';
-@import './approche.css';
-@import './infos.css';
-@import './contact.css';
+
+/* =========================================
+   COMPOSANTS
+========================================= */
+
+@import './components/button.css';
+
+/* =========================================
+   STRUCTURE COMMUNE
+========================================= */
+
 @import './navigation.css';
 @import './footer.css';
-
-@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
-@source '../../storage/framework/views/*.php';
-
 

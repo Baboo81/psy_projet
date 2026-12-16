@@ -3,7 +3,7 @@
 @section('hide_footer', 'true')
 
 @push('styles')
-    @vite(['resources/css/reset.css', 'resources/css/contact.css'])
+    @vite(['resources/css/contact.css'])
 @endpush
 
 @section('title', 'Contact et rendez-vous | Isabel Rodriguez Perez')

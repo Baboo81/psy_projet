@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @push('styles')
-    @vite(['resources/css/reset.css', 'resources/css/home.css'])
+    @vite(['resources/css/home.css'])
 @endpush
 
 @section('title', 'Isabel Rodriguez Perez Psychologue Bruxelles')
