@@ -1,5 +1,7 @@
 @extends('layouts.app')
 
+@section('hide_footer', 'true')
+
 @push('styles')
     @vite(['resources/css/reset.css', 'resources/css/contact.css'])
 @endpush

@@ -56,7 +56,9 @@
     </main>
 
     {{-- Footer --}}
-    @include('partials.footer')
+    @unless(View::hasSection('hide_footer'))
+        @include('partials.footer')
+    @endunless
 
     {{-- Lucide --}}
     <script src="https://unpkg.com/lucide@latest"></script>
