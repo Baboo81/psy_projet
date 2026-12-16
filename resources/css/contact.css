@@ -2,52 +2,75 @@
    CONTACT
 ========================================= */
 
-.contact-card {
+.contact-card
+{
     background-color: #e5e5e5;
     border-radius: 40px;
     padding: clamp(2rem, 5vw, 4rem);
 }
 
 /* Illustration */
-.contact-image {
+.contact-image
+{
     width: 100%;
     max-width: 220px;
     height: auto;
 }
 
 /* Titres */
-.contact-subtitle {
-    font-size: clamp(1.25rem, 2vw, 1.75rem);
+.contact-subtitle
+{
+    font-size: clamp(1.25rem, 2.5vw, 2rem);
     font-weight: 400;
-    margin-bottom: 1rem;
+    margin-bottom: 0.5rem;
 }
 
 /* Numéro de téléphone */
-.contact-phone {
+.contact-phone
+{
     display: inline-block;
-    font-size: 1.5rem;
+    font-size: clamp(1.25rem, 2vw, 1.75rem);
     color: inherit;
     text-decoration: none;
     transition: color 0.3s ease;
 }
 
-.contact-phone:hover {
+.contact-phone:hover,
+.contact-phone:focus-visible
+{
     color: #529e35;
 }
+
+.contact-icon
+ {
+    width: clamp(32px, 4vw, 50px);
+    height: auto;
+    flex-shrink: 0;
+}
+
 
 /* =========================================
    RESPONSIVE
 ========================================= */
 
-@media (max-width: 767.98px) {
+@media (max-width: 767.98px)
+{
 
-    .contact-card {
+    .contact-card
+    {
         border-radius: 25px;
         text-align: center;
     }
 
-    .contact-image {
+    .contact-image
+    {
         max-width: 140px;
+    }
+
+    .contact-item
+    {
+        justify-content: center;
+        text-align: center;
     }
 
 }

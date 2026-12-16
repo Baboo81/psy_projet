@@ -15,7 +15,7 @@ return [
     'email' => [
         'title' => 'Par mail :',
         'button' => 'Prendre contact',
-        'address' => '',
+        'address' => 'rodriguez.isabel@hotmail.com',
     ],
 
 ];
