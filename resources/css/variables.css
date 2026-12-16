@@ -1,0 +1,32 @@
+/* =========================================
+   DESIGN SYSTEM
+   Variables globales
+========================================= */
+
+:root
+{
+
+    /* Couleurs principales */
+    --noir: #282828;
+    --orange: #F08109;
+    --vert: #5EB032;
+    --blanc: #FFFFFF;
+
+    /* Couleurs secondaires */
+    --vert-accent: #529E35;
+    --gris-clair: #E5E5E5;
+    --vert-clair: #F5F7F3;
+
+    /* Typographie */
+    --font-primary: 'Roboto', sans-serif;
+    --font-secondary: 'Bodoni Moda', serif;
+
+    /* Bordures */
+    --radius-card: 40px;
+    --radius-card-mobile: 25px;
+    --radius-small: 12px;
+
+    /* Transitions */
+    --transition-default: 0.3s ease;
+
+}

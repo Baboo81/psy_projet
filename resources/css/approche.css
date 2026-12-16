@@ -17,45 +17,6 @@ html, body
 }
 
 /* =========================================
-   TYPOGRAPHIE
-========================================= */
-
-.main-text {
-    line-height: 1.7;
-}
-
-.main-text p {
-    margin: 0 0 1rem;
-}
-
-.main-text p:last-child {
-    margin-bottom: 0;
-}
-
-
-/* =========================================
-   TITRES DES SECTIONS
-========================================= */
-
-.section-title {
-    position: relative;
-    display: inline-block;
-    padding-bottom: 1.25rem;
-    margin-bottom: 1.5rem;
-}
-
-.section-title::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 65%;
-    height: 2px;
-    background-color: #529e35;
-}
-
-
-/* =========================================
    APPROCHE THERAPEUTIQUE
 ========================================= */
 

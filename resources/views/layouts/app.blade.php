@@ -35,9 +35,6 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
 
-    {{-- Leaflet CSS --}}
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-
     {{-- Vite --}}
     @vite(['resources/css/app.css' , 'resources/js/app.js'])
 
@@ -62,9 +59,6 @@
 
     {{-- Lucide --}}
     <script src="https://unpkg.com/lucide@latest"></script>
-
-    {{-- Leaflet JS --}}
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
     {{-- Scripts spécifiques --}}
     @stack('scripts')

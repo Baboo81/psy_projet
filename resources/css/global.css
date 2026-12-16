@@ -1,0 +1,101 @@
+/* =========================================
+   STYLES GLOBAUX
+========================================= */
+
+html,
+body
+{
+    width: 100%;
+    overflow-x: hidden;
+    font-family: var(--font-primary);
+    min-height: 100%;
+}
+
+/* =========================================
+   TITRES DES SECTIONS
+========================================= */
+
+.section-title
+{
+    position: relative;
+    display: inline-block;
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    font-weight: 400;
+    line-height: 1.4;
+    padding-bottom: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.section-title::after
+{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 65%;
+    height: 2px;
+    background-color: var(--vert-accent);
+}
+
+/* =========================================
+   TYPOGRAPHIE
+========================================= */
+
+.main-text
+{
+    font-size: clamp(1.2rem, 2vw, 1.4rem);
+    line-height: 1.7;
+}
+
+.main-text p
+{
+    margin: 0 0 1rem;
+}
+
+.main-text p:last-child
+{
+    margin-bottom: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 767.98px)
+{
+    .main-text
+    {
+        line-height: 1.6;
+    }
+}
+
+/* =========================================
+   LISTES
+========================================= */
+
+.audience-list,
+.qualifications-list,
+.infos-list
+{
+    list-style: disc;
+    padding-left: 1.5rem;
+    margin-bottom: 0;
+}
+
+.audience-list,
+.infos-list
+{
+    margin-top: 1.5rem;
+}
+
+.audience-list li,
+.qualifications-list li,
+.infos-list li
+{
+    padding: 0.4rem 0;
+}
+
+.audience-list li::marker,
+.qualifications-list li::marker,
+.infos-list li::marker
+{
+    color: var(--vert-accent);
+}
