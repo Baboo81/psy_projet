@@ -1,14 +1,10 @@
 @extends('layouts.app')
 
 @push('styles')
-    @vite([
-        'resources/css/reset.css',
-        'resources/css/contact.css'
-    ])
+    @vite(['resources/css/reset.css', 'resources/css/contact.css'])
 @endpush
 
-@section('title',
-    'Contact et rendez-vous | Isabel Rodriguez Perez')
+@section('title', 'Contact et rendez-vous | Isabel Rodriguez Perez')
 
 @section('meta_description',
     'Prenez rendez-vous avec Isabel Rodriguez Perez,
@@ -31,11 +27,7 @@
                     {{-- Illustration --}}
                     <div class="col-12 col-md-5 text-center">
 
-                        <img
-                            src="{{ asset('assets/img/svg/rdv.svg') }}"
-                            alt=""
-                            class="img-fluid contact-image"
-                        >
+                        <img src="{{ asset('assets/img/svg/rdv.svg') }}" alt="" class="img-fluid contact-image">
 
                     </div>
 
@@ -43,35 +35,42 @@
                     <div class="col-12 col-md-7 text-muted">
 
                         {{-- Téléphone --}}
-                        <div class="contact-item mb-4">
+                        <div class="contact-item d-flex align-items-start gap-3 mb-4">
 
-                            <h2 class="contact-subtitle">
-                                {{ $contactData['phone']['title'] }}
-                            </h2>
+                            {{-- Icône téléphone --}}
+                            <img src="{{ asset($contactData['phone']['icon']) }}" alt="" class="contact-icon">
 
-                            <a
-                                href="{{ $contactData['phone']['href'] }}"
-                                class="contact-phone"
-                            >
-                                {{ $contactData['phone']['number'] }}
-                            </a>
+                            {{-- Informations téléphoniques --}}
+                            <div>
+                                <h2 class="contact-subtitle">
+                                    {{ $contactData['phone']['title'] }}
+                                </h2>
+
+                                <a href="{{ $contactData['phone']['href'] }}" class="contact-phone">
+                                    {{ $contactData['phone']['number'] }}
+                                </a>
+                            </div>
 
                         </div>
 
                         {{-- Email --}}
-                        <div class="contact-item">
+                        <div class="contact-item d-flex align-items-start gap-3">
 
-                            <h2 class="contact-subtitle">
-                                {{ $contactData['email']['title'] }}
-                            </h2>
+                            {{-- Icône email --}}
+                            <img src="{{ asset($contactData['email']['icon']) }}" alt="" class="contact-icon">
 
-                            @if ($contactData['email']['address'])
-                                <x-button
-                                    :href="'mailto:' . $contactData['email']['address']"
-                                >
-                                    {{ $contactData['email']['button'] }}
-                                </x-button>
-                            @endif
+                            {{-- Informations électroniques --}}
+                            <div>
+                                <h2 class="contact-subtitle">
+                                    {{ $contactData['email']['title'] }}
+                                </h2>
+
+                                @if ($contactData['email']['address'])
+                                    <x-button :href="'mailto:' . $contactData['email']['address']">
+                                        {{ $contactData['email']['button'] }}
+                                    </x-button>
+                                @endif
+                            </div>
 
                         </div>
 
@@ -80,8 +79,6 @@
                 </div>
 
             </div>
-
-        </div>
     </section>
     {{-- Section : Contact END --}}
 
